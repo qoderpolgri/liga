@@ -1,0 +1,6 @@
+{
+  "name": "Studio Liga Janda — Video & Layer Editor",
+  "description": "Studio produksi video pertarungan kocak 13 detik rasio 9:16 ala Liga Janda (Mark Zuckerberg vs Larry Page) dengan animasi gambar ke video dan editor layer SVG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
